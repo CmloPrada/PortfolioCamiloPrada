@@ -21,6 +21,7 @@ import GitIcon from '../assets/logos/git.png'
 import Selenium from '../assets/logos/selenium.png'
 import PostmanLogo from '../assets/logos/postman.png'
 import Playwright from '../assets/logos/playwright.svg'
+import n8nLogo from '../assets/logos/n8nLogo.png'
 
 
 export const tecnologiesData = [
@@ -62,6 +63,7 @@ export const tecnologiesData = [
             { title : "Selenium", icon : Selenium},
             { title : "PlayWright", icon : Playwright},
             { title : "Git", icon : GitIcon},
+            { title : "n8n", icon : n8nLogo},
         ]
     },
 ]
