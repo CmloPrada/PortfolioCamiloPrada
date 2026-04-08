@@ -20,11 +20,15 @@ export const experienceData = [
         company : "High Quality Marketing Intelligence",
         status : "finished",
         description : `
-            During my internship in the Information Technology department, I contributed to the development of web applications 
-            aimed at optimizing Human Resources processes, participating in requirements gathering, database administration, and
-            the creation of customized reports using BIRT. I developed solutions that improved information management efficiency,
-            automated manual administrative tasks to reduce response times, and worked with technologies such as PHP, JavaScript, 
-            jQuery, MySQL, Java, and C# in mixed development environments
+            During my internship in the Information Technology department, I contributed to the development of web 
+            applications aimed at optimizing Human Resources processes, participating in requirements gathering, database 
+            administration, and the creation of customized reports using BIRT. I developed solutions that improved 
+            information management efficiency and automated manual administrative tasks to reduce response times. 
+            Additionally, I gained hands-on experience managing Linux environments for application deployment and 
+            service configuration, containerizing workloads using Docker to ensure consistent and portable development 
+            environments, and supporting cloud infrastructure tasks on AWS and Azure, including virtual machine 
+            provisioning, storage management, and basic networking configuration. I worked with technologies such as 
+            PHP, JavaScript, jQuery, MySQL, Java, and C# in mixed development environments.
         `,
         period : "Dec - 2024 | June - 2025"
     }

@@ -36,11 +36,12 @@ const AboutMe = () => {
                                         md:text-xl 
                                         lg:text-lg"
                   >
-                    I am a Software Development Technologist with experience in
-                    web development and data analysis. I have worked as a junior
-                    developer, building corporate websites, developing internal
-                    applications, and working with databases to collect, clean,
-                    and analyze data for business insights.
+                  I am a Software Development Technologist with experience in web development, data analysis, and cloud 
+                  infrastructure. I have worked as a junior developer, building corporate websites, developing internal 
+                  applications, and working with databases to collect, clean, and analyze data for business insights. 
+                  I have also gained hands-on experience managing Linux environments, containerizing applications with 
+                  Docker, and working with cloud platforms such as AWS and Azure for infrastructure provisioning, 
+                  storage, and networking tasks.
                   </p>
                   <br />
                   <p
@@ -50,12 +51,11 @@ const AboutMe = () => {
                                         md:text-xl 
                                         lg:text-lg"
                   >
-                    I have hands-on experience with JavaScript, React, PHP,
-                    Python, and SQL. I enjoy creating clean, functional, and
-                    user-friendly interfaces, as well as building efficient
-                    backend solutions that solve real problems. I am also
-                    comfortable working with tools like Power BI for data
-                    visualization and reporting.
+                  I have practical experience with JavaScript, React, PHP, Python, SQL, and shell scripting in Linux 
+                  environments. I enjoy creating clean, functional, and user-friendly interfaces, as well as building 
+                  efficient backend solutions that solve real problems. I am also comfortable working with tools 
+                  like Power BI for data visualization, Docker for containerization, and AWS and Azure services for 
+                  scalable and reliable deployments.
                   </p>
                   <br />
                   <p
@@ -65,9 +65,9 @@ const AboutMe = () => {
                                         md:text-xl 
                                         lg:text-lg"
                   >
-                    I am passionate about continuous learning, improving my
-                    technical skills, and contributing to projects where I can
-                    create impact through technology.
+                    I am passionate about continuous learning, expanding my skills across both software 
+                    development and cloud infrastructure, and contributing to projects where I can create 
+                    impact through technology.
                   </p>
                 </div>
 
