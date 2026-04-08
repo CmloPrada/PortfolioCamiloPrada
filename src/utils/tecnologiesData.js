@@ -23,7 +23,7 @@ import Selenium from '../assets/logos/selenium.png'
 import PostmanLogo from '../assets/logos/postman.png'
 import Playwright from '../assets/logos/playwright.svg'
 import n8nLogo from '../assets/logos/n8nLogo.png'
-
+import VercelLogo from '../assets/logos/vercel.png'
 //Cloud & DevOps
 import AWS from '../assets/logos/awsLogo.png'
 import Azure from '../assets/logos/azureLogo.png'
@@ -73,6 +73,7 @@ export const tecnologiesData = [
             { title : "PlayWright", icon : Playwright},
             { title : "Git", icon : GitIcon},
             { title : "n8n", icon : n8nLogo},
+            { title : "Vercel", icon : VercelLogo},
         ]
     },
         {
